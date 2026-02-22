@@ -1,0 +1,513 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>The Good Life — Knowledge Base</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<nav class="nav" role="tablist">
+<div class="nav-inner">
+  <button onclick="showTab('home')" class="active" role="tab">Home</button>
+  <button onclick="showTab('good-life')" role="tab">What Makes Life Good</button>
+  <button onclick="showTab('people')" role="tab">How People Work</button>
+  <button onclick="showTab('relationships')" role="tab">Relationships</button>
+  <button onclick="showTab('mental-health')" role="tab">Mental Health</button>
+  <button onclick="showTab('applied')" role="tab">Applied Wisdom</button>
+</div>
+</nav>
+
+<div class="container">
+
+<!-- HOME -->
+<div id="home" class="tab-content active">
+  <h1>The Good Life — Knowledge Base</h1>
+  <p class="subtitle">Understanding what makes life meaningful, how people work, and how to build better relationships.</p>
+
+  <h2>Purpose</h2>
+  <p>This is a curated knowledge base for understanding the good life — not as abstract philosophy, but grounded in psychology, research, and actionable wisdom.</p>
+
+  <p>The goal: <strong>Know yourself. Understand others. Build better relationships. Live well.</strong></p>
+
+  <h2>What's Here</h2>
+  <div class="cards">
+    <div class="card">
+      <h3>What Makes Life Good</h3>
+      <p>Research-backed foundations of well-being. What actually matters for a meaningful, fulfilling life.</p>
+    </div>
+    <div class="card">
+      <h3>How People Work</h3>
+      <p>Psychology fundamentals: personality, attachment, motivations, cognitive patterns. Mental models for understanding others and yourself.</p>
+    </div>
+    <div class="card">
+      <h3>Relationships</h3>
+      <p>Healthy vs. dysfunctional dynamics. Boundaries, conflict, repair. How connection shapes your life.</p>
+    </div>
+    <div class="card">
+      <h3>Mental Health</h3>
+      <p>What well-adjusted looks like. What dysfunction looks like. Emotional regulation, resilience, self-awareness.</p>
+    </div>
+    <div class="card">
+      <h3>Applied Wisdom</h3>
+      <p>How to use this knowledge. Practices, red flags, repair strategies, self-work tools.</p>
+    </div>
+  </div>
+
+  <h2>How to Use This</h2>
+  <p>This is a <strong>living document</strong>. Start with what interests you. Build it over time as you learn. Let it evolve.</p>
+  
+  <p>Knowledge without application is just trivia. The goal is to internalize these ideas and use them to live better.</p>
+</div>
+
+<!-- WHAT MAKES LIFE GOOD -->
+<div id="good-life" class="tab-content">
+  <h1>What Makes Life Good</h1>
+  <p class="subtitle">Research-backed foundations of well-being and meaning.</p>
+
+  <div class="concept">
+    <div class="concept-title">Relationships > Everything</div>
+    <div class="concept-description">The Harvard Study of Adult Development (85+ years) found that the quality of your relationships is the strongest predictor of long-term happiness and health. Not wealth, not fame, not achievement — <strong>connection</strong>. Quality matters more than quantity. One deep, secure relationship outweighs dozens of shallow ones.</div>
+  </div>
+
+  <div class="concept">
+    <div class="concept-title">Meaning & Purpose</div>
+    <div class="concept-description">Viktor Frankl: "He who has a why to live can bear almost any how." Meaning comes from contribution, values-aligned action, and choosing what to carry. It's not about avoiding suffering — it's about making suffering worthwhile.</div>
+  </div>
+
+  <div class="concept">
+    <div class="concept-title">Self-Determination Theory: Autonomy, Competence, Relatedness</div>
+    <div class="concept-description">Human flourishing requires three core needs: <strong>Autonomy</strong> (agency, choice), <strong>Competence</strong> (mastery, growth), <strong>Relatedness</strong> (connection, belonging). When these are met, intrinsic motivation and well-being follow. When they're thwarted, you suffer.</div>
+  </div>
+
+  <div class="concept">
+    <div class="concept-title">Health is Foundational</div>
+    <div class="concept-description">You can't think clearly, regulate emotions, or show up for others when you're exhausted, inflamed, or dysregulated. Sleep, movement, nutrition, and stress management aren't optional — they're the foundation everything else builds on.</div>
+  </div>
+
+  <div class="concept">
+    <div class="concept-title">Money: Diminishing Returns</div>
+    <div class="concept-description">Research shows money correlates with happiness up to ~$75k-$95k (2023 dollars) — enough to cover basic needs and some security. Beyond that, gains are marginal. Financial security matters. Wealth chasing doesn't.</div>
+  </div>
+
+  <h2>Recommended Reading</h2>
+  <div class="reading-list">
+    <div class="book">
+      <div class="book-title">Man's Search for Meaning</div>
+      <div class="book-author">Viktor Frankl</div>
+      <div class="book-note">Meaning through suffering. Logotherapy. Essential.</div>
+    </div>
+    <div class="book">
+      <div class="book-title">The Good Life: Lessons from the World's Longest Study on Happiness</div>
+      <div class="book-author">Robert Waldinger & Marc Schulz</div>
+      <div class="book-note">Harvard Study findings. Relationships are everything.</div>
+    </div>
+    <div class="book">
+      <div class="book-title">Drive: The Surprising Truth About What Motivates Us</div>
+      <div class="book-author">Daniel Pink</div>
+      <div class="book-note">Self-Determination Theory, autonomy, mastery, purpose.</div>
+    </div>
+  </div>
+</div>
+
+<!-- HOW PEOPLE WORK -->
+<div id="people" class="tab-content">
+  <h1>How People Work</h1>
+  <p class="subtitle">Psychology fundamentals for understanding yourself and others.</p>
+
+  <h2>Personality: The Big Five</h2>
+  <div class="section">
+    <div class="section-title">OCEAN Model</div>
+    <div class="section-content">
+      The most scientifically robust personality framework. Five traits, each on a spectrum:<br><br>
+      <strong>Openness:</strong> Curiosity, creativity, intellectual engagement<br>
+      <strong>Conscientiousness:</strong> Organization, discipline, goal orientation<br>
+      <strong>Extraversion:</strong> Social energy, assertiveness, positive emotions<br>
+      <strong>Agreeableness:</strong> Cooperation, empathy, trust<br>
+      <strong>Neuroticism:</strong> Emotional stability vs. reactivity, anxiety<br><br>
+      These traits are ~40-60% heritable, relatively stable over time, and predict life outcomes (job performance, relationships, health).
+    </div>
+  </div>
+
+  <h2>Attachment Styles</h2>
+  <div class="concept">
+    <div class="concept-title">Secure Attachment</div>
+    <div class="concept-description">Comfortable with intimacy and independence. Can trust, communicate needs, handle conflict. Formed when caregivers were consistently responsive. About 50% of adults.</div>
+  </div>
+
+  <div class="concept">
+    <div class="concept-title">Anxious Attachment</div>
+    <div class="concept-description">Fear of abandonment. Hyper-vigilant to relationship threats. Seeks constant reassurance. Protest behaviors when triggered (clinging, anger). Formed when caregivers were inconsistent.</div>
+  </div>
+
+  <div class="concept">
+    <div class="concept-title">Avoidant Attachment</div>
+    <div class="concept-description">Discomfort with intimacy. Values independence over connection. Emotionally distant, withdraws under stress. Formed when caregivers were dismissive or intrusive.</div>
+  </div>
+
+  <div class="concept">
+    <div class="concept-title">Disorganized Attachment</div>
+    <div class="concept-description">Conflicting desires for closeness and distance. Often from trauma or frightening caregivers. Approach-avoidance patterns. Hardest to manage.</div>
+  </div>
+
+  <h2>Cognitive Biases & Defense Mechanisms</h2>
+  <p>We don't see reality — we interpret it through filters. Understanding these helps you catch distortions in yourself and others.</p>
+  
+  <div class="section">
+    <div class="section-title">Common Cognitive Biases</div>
+    <div class="section-content">
+      <strong>Confirmation bias:</strong> Seeking info that confirms what you already believe<br>
+      <strong>Fundamental attribution error:</strong> Judging others by actions, yourself by intentions<br>
+      <strong>Negativity bias:</strong> Bad experiences weigh heavier than good ones<br>
+      <strong>Availability heuristic:</strong> Overestimating likelihood of recent/vivid events<br>
+      <strong>Sunk cost fallacy:</strong> Continuing something because you've already invested
+    </div>
+  </div>
+
+  <div class="section">
+    <div class="section-title">Defense Mechanisms (Freud, refined by modern psychology)</div>
+    <div class="section-content">
+      <strong>Denial:</strong> Refusing to accept reality<br>
+      <strong>Projection:</strong> Attributing your own unacceptable feelings to others<br>
+      <strong>Rationalization:</strong> Creating logical explanations for emotional decisions<br>
+      <strong>Displacement:</strong> Redirecting emotions to safer targets<br>
+      <strong>Sublimation:</strong> Channeling unacceptable impulses into productive outlets (healthiest)
+    </div>
+  </div>
+
+  <h2>Recommended Reading</h2>
+  <div class="reading-list">
+    <div class="book">
+      <div class="book-title">Attached: The New Science of Adult Attachment</div>
+      <div class="book-author">Amir Levine & Rachel Heller</div>
+      <div class="book-note">Best intro to attachment theory in relationships.</div>
+    </div>
+    <div class="book">
+      <div class="book-title">Thinking, Fast and Slow</div>
+      <div class="book-author">Daniel Kahneman</div>
+      <div class="book-note">Cognitive biases, System 1 vs. System 2 thinking.</div>
+    </div>
+  </div>
+</div>
+
+<!-- RELATIONSHIPS -->
+<div id="relationships" class="tab-content">
+  <h1>Relationship Dynamics</h1>
+  <p class="subtitle">Healthy vs. dysfunctional patterns. Boundaries, conflict, and repair.</p>
+
+  <h2>Healthy Relationship Patterns</h2>
+  <div class="concept">
+    <div class="concept-title">Trust & Safety</div>
+    <div class="concept-description">You can be vulnerable without fear of judgment, abandonment, or retaliation. Consistency breeds trust. Inconsistency destroys it.</div>
+  </div>
+
+  <div class="concept">
+    <div class="concept-title">Repair After Rupture</div>
+    <div class="concept-description">John Gottman: Healthy relationships aren't conflict-free — they repair effectively. Acknowledge harm, take responsibility, make amends, rebuild. Ruptures without repair erode connection.</div>
+  </div>
+
+  <div class="concept">
+    <div class="concept-title">Reciprocity</div>
+    <div class="concept-description">Give and take are roughly balanced over time. Not transactional, but mutual. One-sided relationships burn out.</div>
+  </div>
+
+  <div class="concept">
+    <div class="concept-title">Differentiation</div>
+    <div class="concept-description">You can be connected without losing yourself. Maintain your identity, values, and autonomy while in relationship. Enmeshment (fusion) and disconnection (isolation) are both unhealthy.</div>
+  </div>
+
+  <h2>Dysfunctional Patterns</h2>
+  <div class="concept">
+    <div class="concept-title">Enmeshment</div>
+    <div class="concept-description">Blurred boundaries. Over-involvement. Can't tell where one person ends and another begins. Common in families with poor differentiation. Feels close but suffocating.</div>
+  </div>
+
+  <div class="concept">
+    <div class="concept-title">Codependency</div>
+    <div class="concept-description">One person enables dysfunction (addiction, irresponsibility) while sacrificing their own needs. Caretaking becomes identity. Boundary issues. Often rooted in childhood roles.</div>
+  </div>
+
+  <div class="concept">
+    <div class="concept-title">The Gottman "Four Horsemen" (Predictors of Divorce)</div>
+    <div class="concept-description">
+      <strong>Criticism:</strong> Attacking character, not behavior<br>
+      <strong>Contempt:</strong> Disgust, mockery, superiority (most toxic)<br>
+      <strong>Defensiveness:</strong> Refusing responsibility, counterattacking<br>
+      <strong>Stonewalling:</strong> Emotional withdrawal, shutting down
+    </div>
+  </div>
+
+  <h2>Boundaries</h2>
+  <p>Boundaries aren't walls — they're clarity about where you end and others begin. They protect connection, not prevent it.</p>
+
+  <div class="section">
+    <div class="section-title">What Boundaries Are</div>
+    <div class="section-content">
+      Statements of what you will/won't accept, do, or tolerate. Not controlling others — controlling your own participation.<br><br>
+      <strong>Examples:</strong><br>
+      "I don't discuss my finances with extended family."<br>
+      "I leave conversations when yelling starts."<br>
+      "I need 30 minutes alone after work before I can engage."
+    </div>
+  </div>
+
+  <div class="section">
+    <div class="section-title">Why They Matter</div>
+    <div class="section-content">
+      Without boundaries, you burn out, resent others, and lose yourself. Healthy relationships require them. People who respect your boundaries are safe. People who violate them repeatedly aren't.
+    </div>
+  </div>
+
+  <h2>Recommended Reading</h2>
+  <div class="reading-list">
+    <div class="book">
+      <div class="book-title">The Seven Principles for Making Marriage Work</div>
+      <div class="book-author">John Gottman</div>
+      <div class="book-note">Research-backed relationship science. Repair, conflict, friendship.</div>
+    </div>
+    <div class="book">
+      <div class="book-title">Boundaries: When to Say Yes, How to Say No</div>
+      <div class="book-author">Henry Cloud & John Townsend</div>
+      <div class="book-note">Christian framing, but universally useful boundary work.</div>
+    </div>
+    <div class="book">
+      <div class="book-title">Hold Me Tight</div>
+      <div class="book-author">Sue Johnson</div>
+      <div class="book-note">Emotionally Focused Therapy (EFT). Attachment in adult relationships.</div>
+    </div>
+  </div>
+</div>
+
+<!-- MENTAL HEALTH -->
+<div id="mental-health" class="tab-content">
+  <h1>Mental Health & Adjustment</h1>
+  <p class="subtitle">What well-adjusted looks like. What dysfunction looks like. The spectrum.</p>
+
+  <h2>Emotional Regulation</h2>
+  <div class="concept">
+    <div class="concept-title">Healthy Coping</div>
+    <div class="concept-description">Feel emotions, tolerate discomfort, respond (not react). Tools: grounding, breath work, movement, naming emotions, talking it out. You ride the wave instead of drowning or running.</div>
+  </div>
+
+  <div class="concept">
+    <div class="concept-title">Avoidance & Suppression</div>
+    <div class="concept-description">Numbing, distraction, denial. Short-term relief, long-term cost. Emotions don't go away — they leak out sideways (irritability, somatic symptoms, depression).</div>
+  </div>
+
+  <div class="concept">
+    <div class="concept-title">Dysregulation</div>
+    <div class="concept-description">Overwhelmed by emotions. Can't think clearly. Impulsive reactions. Fight/flight/freeze/fawn. Often rooted in trauma or poor emotional modeling in childhood.</div>
+  </div>
+
+  <h2>Self-Awareness</h2>
+  <p>The capacity to observe yourself — thoughts, emotions, patterns, blind spots. Metacognition. The difference between "I am angry" and "I notice I'm feeling anger."</p>
+
+  <div class="section">
+    <div class="section-title">Why It Matters</div>
+    <div class="section-content">
+      You can't change what you don't see. Self-awareness is the foundation of growth. Without it, you're reactive, stuck in patterns, blind to your impact on others.
+    </div>
+  </div>
+
+  <h2>Resilience</h2>
+  <div class="concept">
+    <div class="concept-title">What It Is</div>
+    <div class="concept-description">The ability to adapt to stress, adversity, and trauma. Not invulnerability — flexibility. Bending without breaking. Built through secure attachment, emotional regulation, meaning-making, and support.</div>
+  </div>
+
+  <div class="concept">
+    <div class="concept-title">Post-Traumatic Growth</div>
+    <div class="concept-description">Not everyone who experiences trauma is broken by it. Some emerge with deeper meaning, stronger relationships, greater appreciation for life. Growth through adversity is possible — but not guaranteed.</div>
+  </div>
+
+  <h2>Personality Disorders (Cluster B)</h2>
+  <p>Not to diagnose others, but to recognize patterns that harm relationships.</p>
+
+  <div class="section">
+    <div class="section-title">Narcissistic Personality Disorder (NPD)</div>
+    <div class="section-content">
+      Grandiosity, need for admiration, lack of empathy. Fragile self-esteem masked by arrogance. Exploitative, entitled. Cannot handle criticism. Relationships serve their ego.
+    </div>
+  </div>
+
+  <div class="section">
+    <div class="section-title">Borderline Personality Disorder (BPD)</div>
+    <div class="section-content">
+      Fear of abandonment, unstable relationships, identity disturbance, emotional dysregulation. Splitting (black-and-white thinking). Intense but volatile. Often rooted in trauma or invalidating environments.
+    </div>
+  </div>
+
+  <div class="section">
+    <div class="section-title">Red Flags</div>
+    <div class="section-content">
+      • Chronic lying or manipulation<br>
+      • Inability to take responsibility (always someone else's fault)<br>
+      • Violates boundaries repeatedly<br>
+      • Punishes you for having needs or feelings<br>
+      • Makes you feel crazy (gaslighting)<br>
+      • Love-bombing followed by devaluation
+    </div>
+  </div>
+
+  <h2>Recommended Reading</h2>
+  <div class="reading-list">
+    <div class="book">
+      <div class="book-title">The Body Keeps the Score</div>
+      <div class="book-author">Bessel van der Kolk</div>
+      <div class="book-note">Trauma, regulation, healing. Essential.</div>
+    </div>
+    <div class="book">
+      <div class="book-title">Stop Walking on Eggshells</div>
+      <div class="book-author">Paul Mason & Randi Kreger</div>
+      <div class="book-note">BPD relationships, boundary work.</div>
+    </div>
+    <div class="book">
+      <div class="book-title">Whole Again</div>
+      <div class="book-author">Jackson MacKenzie</div>
+      <div class="book-note">Recovery from narcissistic/toxic relationships.</div>
+    </div>
+  </div>
+</div>
+
+<!-- APPLIED WISDOM -->
+<div id="applied" class="tab-content">
+  <h1>Applied Wisdom</h1>
+  <p class="subtitle">How to use this knowledge in real life.</p>
+
+  <h2>Key Practices</h2>
+  <div class="concept">
+    <div class="concept-title">Active Listening</div>
+    <div class="concept-description">Listen to understand, not to respond. Reflect back what you heard. Validate before problem-solving. Most people just want to be seen and heard.</div>
+  </div>
+
+  <div class="concept">
+    <div class="concept-title">Nonviolent Communication (NVC)</div>
+    <div class="concept-description">
+      Framework by Marshall Rosenberg:<br>
+      1. <strong>Observation</strong> (facts, no judgment)<br>
+      2. <strong>Feeling</strong> (your emotion)<br>
+      3. <strong>Need</strong> (what you value)<br>
+      4. <strong>Request</strong> (specific, actionable)<br><br>
+      Example: "When you didn't text back (observation), I felt anxious (feeling) because I value connection and reassurance (need). Would you be willing to send a quick message when you're busy? (request)"
+    </div>
+  </div>
+
+  <div class="concept">
+    <div class="concept-title">Setting Boundaries</div>
+    <div class="concept-description">
+      1. Get clear on your limit<br>
+      2. State it calmly, clearly, without apology<br>
+      3. Follow through with consequences if violated<br>
+      4. Expect pushback (especially if you've been boundary-less before)<br>
+      5. Stay firm. Boundaries aren't negotiable.
+    </div>
+  </div>
+
+  <h2>Red Flags (In Yourself)</h2>
+  <div class="section">
+    <div class="section-content">
+      • Chronic avoidance of difficult conversations<br>
+      • People-pleasing at your own expense<br>
+      • Rumination without action<br>
+      • Justifying behavior you wouldn't accept from others<br>
+      • Difficulty naming or expressing emotions<br>
+      • Feeling responsible for others' emotions
+    </div>
+  </div>
+
+  <h2>Red Flags (In Others)</h2>
+  <div class="section">
+    <div class="section-content">
+      • Consistent disrespect of your boundaries<br>
+      • Inability to apologize or take responsibility<br>
+      • Pattern of lying or manipulation<br>
+      • Makes you feel worse about yourself over time<br>
+      • Isolates you from support systems<br>
+      • Explosive anger or emotional volatility<br>
+      • Gaslighting (making you doubt your reality)
+    </div>
+  </div>
+
+  <h2>Repair Strategies</h2>
+  <div class="concept">
+    <div class="concept-title">When You've Hurt Someone</div>
+    <div class="concept-description">
+      1. Acknowledge the harm (specifically)<br>
+      2. Take responsibility (no "but" or defensiveness)<br>
+      3. Express genuine remorse<br>
+      4. Ask what they need to feel safe again<br>
+      5. Follow through with changed behavior
+    </div>
+  </div>
+
+  <div class="concept">
+    <div class="concept-title">When Someone Has Hurt You</div>
+    <div class="concept-description">
+      1. Feel your feelings first (don't bypass them)<br>
+      2. Decide if repair is possible/worth it<br>
+      3. Name the harm clearly, without attack<br>
+      4. State what you need going forward<br>
+      5. Watch for changed behavior, not just apologies
+    </div>
+  </div>
+
+  <h2>Therapy Modalities Worth Knowing</h2>
+  <div class="section">
+    <div class="section-content">
+      <strong>CBT (Cognitive Behavioral Therapy):</strong> Challenge distorted thoughts, change behavior<br>
+      <strong>ACT (Acceptance & Commitment Therapy):</strong> Accept what you can't control, commit to values-based action<br>
+      <strong>EFT (Emotionally Focused Therapy):</strong> Attachment-based couples therapy<br>
+      <strong>IFS (Internal Family Systems):</strong> Parts work, inner dialogue<br>
+      <strong>EMDR:</strong> Trauma processing through bilateral stimulation<br>
+      <strong>DBT (Dialectical Behavior Therapy):</strong> Emotional regulation, distress tolerance (originally for BPD)
+    </div>
+  </div>
+
+  <h2>Recommended Reading</h2>
+  <div class="reading-list">
+    <div class="book">
+      <div class="book-title">Nonviolent Communication</div>
+      <div class="book-author">Marshall Rosenberg</div>
+      <div class="book-note">Essential communication framework.</div>
+    </div>
+    <div class="book">
+      <div class="book-title">The Happiness Trap</div>
+      <div class="book-author">Russ Harris</div>
+      <div class="book-note">ACT-based. Acceptance, defusion, values.</div>
+    </div>
+    <div class="book">
+      <div class="book-title">No Bad Parts</div>
+      <div class="book-author">Richard Schwartz</div>
+      <div class="book-note">IFS intro. Self-compassion through parts work.</div>
+    </div>
+  </div>
+</div>
+
+</div>
+
+<script>
+function showTab(tabId) {
+  // Hide all tabs
+  document.querySelectorAll('.tab-content').forEach(tab => {
+    tab.classList.remove('active');
+  });
+  
+  // Remove active state from all buttons
+  document.querySelectorAll('.nav button').forEach(btn => {
+    btn.classList.remove('active');
+  });
+  
+  // Show selected tab
+  document.getElementById(tabId).classList.add('active');
+  
+  // Mark button as active
+  event.target.classList.add('active');
+  
+  // Scroll to top
+  window.scrollTo(0, 0);
+}
+</script>
+
+</body>
+</html>
